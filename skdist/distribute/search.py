@@ -20,7 +20,6 @@ from sklearn.model_selection import (
 )
 from sklearn.metrics import check_scoring
 from sklearn.base import BaseEstimator, is_classifier
-from sklearn.utils.metaestimators import if_delegate_has_method
 from sklearn.utils.validation import indexable
 
 from functools import partial
@@ -51,6 +50,7 @@ from .utils import (
     _check_multimetric_scoring,
     _safe_split,
     _dict_slice_remove,
+    if_delegate_has_method
 )
 from .base import _clone, _get_value, _parse_partitions
 
