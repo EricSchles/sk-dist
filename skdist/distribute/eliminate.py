@@ -5,7 +5,6 @@ Feature selection models
 import numpy as np
 
 from sklearn.base import BaseEstimator, ClassifierMixin, is_classifier
-from sklearn.utils.metaestimators import if_delegate_has_method
 from sklearn.utils import check_X_y, safe_sqr
 from sklearn.model_selection import check_cv
 from sklearn.metrics import check_scoring
@@ -15,7 +14,7 @@ from scipy.sparse import issparse
 
 from .validation import _check_is_fitted
 from .base import _parse_partitions, _clone
-from .utils import _safe_split
+from .utils import _safe_split, if_delegate_has_method
 
 __all__ = ["DistFeatureEliminator"]
 
